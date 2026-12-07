@@ -1,6 +1,6 @@
 # Horizon Pool Images
 
-Chrome extension for the on-prem Omnissa Horizon Console. It adds **Master Image** and **Snapshot** columns on **Inventory → Desktops**.
+Chrome extension for the on-prem Omnissa Horizon Console. Adds advanced features to Horizon Admin page
 
 ![Desktops inventory with Master Image and Snapshot columns](docs/desktops-master-image-snapshot.png)
 
