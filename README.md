@@ -1,4 +1,4 @@
-# Horizon Pool Images
+# Horizon Admin Advanced
 
 Chrome extension for the on-prem Omnissa Horizon Console. Adds advanced features to Horizon Admin page
 
